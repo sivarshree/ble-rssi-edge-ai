@@ -1,4 +1,3 @@
-
 import serial
 import csv
 import time
@@ -12,7 +11,7 @@ SAMPLES_PER_DISTANCE = 200
 # Distances to measure, in metres
 DISTANCES = [0, 5, 10, 15, 20, 25, 30]
 
-OUTPUT_FILE = 'rssi_dataset.csv'
+OUTPUT_FILE = 'rssi_datasetNEW.csv'
 
 print("--- RSSI Data Collector Initialized ---")
 print(f"Connecting to ESP32 on {SERIAL_PORT}...")
